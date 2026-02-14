@@ -1,2 +1,2 @@
 # Paranoid
-Automatically kill services if budget exceeds
+Automatically kill server if budget exceeds
